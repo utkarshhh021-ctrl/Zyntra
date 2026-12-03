@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Zyntra</string>
+    <string name="notification_channel_mesh">Zyntra BLE Mesh</string>
+    <string name="notification_channel_mesh_desc">Persistent Bluetooth Low Energy mesh relay and emergency rescue receiver</string>
+    <string name="notification_channel_sos">Zyntra Emergency SOS</string>
+    <string name="notification_channel_sos_desc">High-priority offline rescue alerts received over the BLE mesh</string>
+    <string name="tab_mesh">#mesh</string>
+    <string name="tab_direct">Direct</string>
+    <string name="tab_rooms">Rooms</string>
+    <string name="tab_network">Network</string>
+    <string name="mode_normal">Normal</string>
+    <string name="mode_rescue">Rescue</string>
+    <string name="panic_wipe_title">Confirm Panic Wipe</string>
+    <string name="panic_wipe_body">This permanently destroys your cryptographic identity keypair, all chats, direct messages, rooms, cached peers, outbox, and media files. New keys will be generated immediately.</string>
+    <string name="clear_chat_title">Clear Chat Messages</string>
+    <string name="clear_chat_body">Clears only messages in this conversation. Your identity keys, verified peers, and active BLE mesh links remain untouched.</string>
+</resources>

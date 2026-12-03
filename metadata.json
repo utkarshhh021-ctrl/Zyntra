@@ -1,0 +1,6 @@
+{
+  "name": "Zyntra",
+  "description": "Offline-first Bluetooth Low Energy mesh communication and emergency rescue app with end-to-end encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
